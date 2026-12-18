@@ -32,8 +32,9 @@ Power BI dashboard development
 
 This project demonstrates an end-to-end data analytics workflow using python, SQL, Excel and Power BI to generate meaningful business insights data-driven decisions. 
 
-![Retail Sales Dashboard]
-(04_Power%20Bi/dashboard.png.jpeg)
+# Power BI Dashboard Preview
+
+<img width="1280" height="720" alt="Dashboard png" src="https://github.com/user-attachments/assets/88380394-c7a9-4e8b-9ecf-7c8560204336" />
 
 
 
