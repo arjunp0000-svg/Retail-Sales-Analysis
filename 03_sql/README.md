@@ -1,1 +1,1 @@
-SQL for business analysis and analytical
+SQL Queries for business analysis 
