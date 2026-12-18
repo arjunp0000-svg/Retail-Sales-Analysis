@@ -6,10 +6,10 @@ An end-to-end retail sales analysis project focused on understanding business pe
 
 ## Tools & Technologies
 
-**Python** : Pandas,Numpy,Matplotlib
-**SQL** : Business data analysis
-**Excel** : Data handling and analysis
-**Power BI** : Interactive Dashboard
+- **Python** : Pandas,Numpy,Matplotlib
+- **SQL** : Business data analysis
+- **Excel** : Data handling and analysis
+- **Power BI** : Interactive Dashboard
 
 ## Business Objectives
 
